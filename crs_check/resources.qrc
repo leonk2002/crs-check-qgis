@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/crs_check" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
